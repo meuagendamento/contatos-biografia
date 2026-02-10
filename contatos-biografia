@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meu Perfil Profissional</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f3f2ef;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.header img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+h1 {
+  margin: 0;
+}
+
+.bio {
+  color: #555;
+}
+
+.buttons a {
+  display: inline-block;
+  margin: 10px 10px 0 0;
+  padding: 10px 15px;
+  background: #0a66c2;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.buttons a.whats {
+  background: #25d366;
+}
+
+.section-title {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- PERFIL -->
+  <div class="card header">
+    <img src="https://via.placeholder.com/150" alt="Foto de perfil">
+    <div>
+      <h1>Seu Nome</h1>
+      <p><strong>Sua Profissão</strong></p>
+      <p class="bio">Bio profissional curta, clara e direta. Diga quem você ajuda e como.</p>
+
+      <div class="buttons">
+        <a href="https://instagram.com" target="_blank">Instagram</a>
+        <a href="https://wa.me/55999999999" class="whats" target="_blank">WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- SOBRE -->
+  <div class="card">
+    <div class="section-title">Sobre</div>
+    <p>Texto falando da sua experiência, diferencial e autoridade. Pense como LinkedIn, mas direto.</p>
+  </div>
+
+  <!-- SERVIÇOS -->
+  <div class="card">
+    <div class="section-title">Serviços</div>
+    <ul>
+      <li>Serviço 1</li>
+      <li>Serviço 2</li>
+      <li>Serviço 3</li>
+    </ul>
+  </div>
+
+  <!-- PORTFÓLIO -->
+  <div class="card">
+    <div class="section-title">Portfólio</div>
+    <p>Coloque links, imagens ou resultados do seu trabalho.</p>
+  </div>
+
+</div>
+
+</body>
+</html>
